@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--tailwind css-->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!--css-->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f5f5f5',
+                            100: '#e0e0e0',
+                            200: '#bdbdbd',
+                            300: '#9e9e9e',
+                            400: '#757575',
+                            500: '#616161',
+                            600: '#424242',
+                            700: '#212121',
+                            800: '#1b1b1b',
+                            900: '#0d0d0d',
+                        }
+                    },
+                    boxShadow: {
+                        soft: '0 10px 30px rgba(0, 0, 0, 0.8)',
+
+
+
+
+                    }
+                }
+            }
+        }
+    </script>
+
+</head>
+
+<body class="bg-white text-slate-800">
+    <!--0 index-->
+    <div class="bg-slate-900 text-white text-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-2 text-center">
+            Summer sale:Get 30% off pro plans-ends sunday.
+
+        </div>
+
+    </div>
+    <!--1 part-->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-slate-200">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex h-16 items-center justify-between">
+                <a href="#" class="flex items-center gap-2 font-extrabold text-xl">
+                    <span class="inline-flex h-8 w-8 items-center judtify-center rounded-lg bg-brand-600 text-white
+                    "> T</span>Tailwind 12-UI
+
+                </a>
+                <nav class="hidden md:flex items-center gap-8 font-medium">
+                    <a href="#" class="hover:text-brand-600">Features</a>
+                    <a href="#" class="hover:text-brand-600">Stats</a>
+                    <a href="#" class="hover:text-brand-600">Services</a>
+                    <a href="#" class="hover:text-brand-600">Gallery</a>
+                    <a href="#" class="hover:text-brand-600">Pricing</a>
+                    <a href="#" class="hover:text-brand-600">Contact</a>
+                </nav>
+                <div class="hidden md:flex items-center gap-3">
+                    <a class="px-3 py-3 rounded-lg border border-slate-200 hover:border-brand-600" href="#">Sign in</a>
+                    <a class="px-4 py-2 rounded-lg border-brand-600 text-whit hover:border-brand-700" href="#cta">Get
+                        Started</a>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!--2 part-->
+    <section class="relative overflow-hidden">
+        <div class="absolute inset-0 -z-10">
+            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGNvbXB1dGVyfGVufDB8fDB8fHww"
+                alt="hero" class="h-full w-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-white/90"></div>
+        </div>
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-36">
+            <div class="max-w-3xl text-black">
+                <p class="mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs">
+                    New v3.0 released
+                </p>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight">Design faster with a
+                    beautifil,responsive Telwind UI kit.</h1>
+                <p class="mt-5 text-lg">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati, itaque
+                    optio. Veniam expedita pariatur, itaque qui temporibus sint molestias earum.</p>
+                <div class="mt-8 flex flex-wrap gap-3">
+                    <a href="pricing"
+                        class="px-5 py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold shadow-soft">Buy
+                        Template </a>
+                    <a href="features"
+                        class="px-5 py-3 rounded-xl bg-white/80 text-slate-900 hover:bg-white text-font-semibold">See
+                        Features</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--3 part-->
+    <section id="features" class="py-16 sm:py-20">
+
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl text-center mx-auto mb-12">
+                <h2 class="text3xl sm:text-4xl font-bold">Packed with practical features</h2>
+                <p class="text-slate-600">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Culpa quae ut
+                    ducimus impedit id obcaecati, repellendus omnis harum ullam minima fuga adipisci consectetur
+                    voluptatum voluptatem pariatur eaque dolore laudantium aut!</p>
+            </div>
+            <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                <!--card-->
+                <div class="rounded-2xl border border-slate-200 p-6 hover:shadow-soft transition-shadow">
+                    <div class="h-12 w-12 rounded-xl bg-brand-100 text-brand-700 grid place-items-center
+                    mb-4">1</div>
+                    <h1 class="font-semibold text-lg">Headless & Accessible</h1>
+                    <p class="text-slate-600 mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                        veniam?</p>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 p-6 hover:shadow-soft transition-shadow">
+                    <div class="h-12 w-12 rounded-xl bg-brand-100 text-brand-700 grid place-items-center
+                    mb-4">2</div>
+                    <h1 class="font-semibold text-lg">Responsive & Accessible</h1>
+                    <p class="text-slate-600 mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                        veniam?</p>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 p-6 hover:shadow-soft transition-shadow">
+                    <div class="h-12 w-12 rounded-xl bg-brand-100 text-brand-700 grid place-items-center
+                    mb-4">3</div>
+                    <h1 class="font-semibold text-lg">Modern & Accessible</h1>
+                    <p class="text-slate-600 mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                        veniam?</p>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 p-6 hover:shadow-soft transition-shadow">
+                    <div class="h-12 w-12 rounded-xl bg-brand-100 text-brand-700 grid place-items-center
+                    mb-4">4</div>
+                    <h1 class="font-semibold text-lg">Componentsize & Accessible</h1>
+                    <p class="text-slate-600 mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                        veniam?</p>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 p-6 hover:shadow-soft transition-shadow">
+                    <div class="h-12 w-12 rounded-xl bg-brand-100 text-brand-700 grid place-items-center
+                    mb-4">5</div>
+                    <h1 class="font-semibold text-lg">Utility & Accessible</h1>
+                    <p class="text-slate-600 mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                        veniam?</p>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 p-6 hover:shadow-soft transition-shadow">
+                    <div class="h-12 w-12 rounded-xl bg-brand-100 text-brand-700 grid place-items-center
+                    mb-4">6</div>
+                    <h1 class="font-semibold text-lg">Dark-mode & Accessible</h1>
+                    <p class="text-slate-600 mt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                        veniam?</p>
+                </div>
+
+
+            </div>
+        </div>
+
+
+
+
+    </section>
+
+    <!--4 part-->
+    <section id="stats" class="py-12 bg-slate-50 border-y border-slate-200/70">
+        <div class="container mx-auto px-4 sm:px-6 lh:py-8">
+            <div class="grid gap-8 md:grid-cols-4 text-center">
+                <div>
+                    <div class="text-3xl font-extrabold">12k+</div>
+                    <p class="text-slate-600">Happy Customers</p>
+                </div>
+
+                <div>
+                    <div class="text-3xl font-extrabold">98%</div>
+                    <p class="text-slate-600">Satisfaction </p>
+                </div>
+
+                <div>
+                    <div class="text-3xl font-extrabold">250+</div>
+                    <p class="text-slate-600">Components</p>
+                </div>
+
+                <div>
+                    <div class="text-3xl font-extrabold">4.9</div>
+                    <p class="text-slate-600">Average Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--5 part-->
+    <section id="services" class="py-16 sm:py-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-10 items-center">
+                <div class="rounded-3xl overflow-hidden shadow-soft">
+                    <img src=" https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGNvbXB1dGVyfGVufDB8fDB8fHww"
+                        class="w-full h-85 object-cover" />
+                </div>
+                <div>
+                    <h2 class="text-3xl font-bold mb-3">Design,Build,Ship</h2>
+                    <p class="text-slate-600 mb-6">Lorem ipsum dolor sit amet consectetur adipisicing elit. Labore
+                        impedit fuga unde quia itaque culpa ad aperiam libero tempore corporis.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex gap-4">
+                            <div class="h-10 w-10 rounded-xl bg-brand-1oo grid place-items-center">A</div>
+                            <div>
+                                <h3 class="font-semibold">Product Strategy</h3>
+                                <p class="text-slate-600 text-sm">Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Delectus, quas?</p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex gap-4">
+                            <div class="h-10 w-10 rounded-xl bg-brand-1oo grid place-items-center">B</div>
+                            <div>
+                                <h3 class="font-semibold">UI/UX Design</h3>
+                                <p class="text-slate-600 text-sm">Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Delectus, quas?</p>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex gap-4">
+                            <div class="h-10 w-10 rounded-xl bg-brand-1oo grid place-items-center">C</div>
+                            <div>
+                                <h3 class="font-semibold">Engineering</h3>
+                                <p class="text-slate-600 text-sm">Lorem ipsum dolor sit amet consectetur adipisicing
+                                    elit. Delectus, quas?</p>
+
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#cta" class="inline-block mt-6 px-4 py-2 rounded-lg border border-slate-300">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--6 part-->
+    <section id="gallery" class="py-16 bg-slate-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-end justify-between mb-8">
+                <div>
+                    <h2 class="text-3xl">Showcase</h2>
+                    <p class="text-slate-600">A quick peek at what you can build.</p>
+                </div>
+                <a href="#" class="text-brand-700 hover:underline">View all</a>
+            </div>
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                <img src="https://images.unsplash.com/photo-1484788984921-03950022c9ef?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fGNvbXB1dGVyfGVufDB8fDB8fHww"
+                    alt="gallery" class="rounded-2xl h-52 w-full object-cover" />
+
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjd8fGNvbXB1dGVyfGVufDB8fDB8fHww"
+                    alt="gallery" class="rounded-2xl h-52 w-full object-cover" />
+
+                <img src="https://plus.unsplash.com/premium_photo-1683578888262-22a112723a83?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8c2VvfGVufDB8fDB8fHww"
+                    alt="gallery" class="rounded-2xl h-52 w-full object-cover" />
+
+
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZGlnaXRhbCUyMG1hcmtldGluZ3xlbnwwfHwwfHx8MA%3D%3D"
+                    alt="gallery" class="rounded-2xl h-52 w-full object-cover" />
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!--7 part-->
+    <section class="py-16 sm:py-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 gap-6">
+                <div class="lg:col-span-1 bg-gradient-to-br from-brand-600 to-brand-800 text-white 
+                rounded-3xl p-8">
+                    <h2 class=" text-3xl font-bold mb-3">Lovead by makers</h2>
+                    <p class="text-white/90">Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat quas
+                        explicabo suscipit tempora, doloremque officia!</p>
+
+                    <div class="" mt-6 flex items-center gap-3>
+                        <img class="h-10 w-10 rounded-full "
+                            src="https://images.unsplash.com/photo-1499952127939-9bbf5af6c51c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D"
+                            alt="">
+
+                        <div>
+                            <div class="font-semibold">Avery Patel</div>
+                            <div class="text-sm text-white/80">Product lead,pixelware</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:col-span-2 grid sm:grid-cols-2 gap-6">
+                    <div class="rounded-2xl border border-slate-200 p-6">
+                        <p class="text-slate-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                            error quos tempore unde dignissimos sequi?</p>
+
+                        <div class="mt-4 text-sm text-slate-500">samir -k</div>
+
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 p-6">
+                        <p class="text-slate-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                            error quos tempore unde dignissimos sequi?</p>
+
+                        <div class="mt-4 text-sm text-slate-500">samir -k</div>
+
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 p-6">
+                        <p class="text-slate-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                            error quos tempore unde dignissimos sequi?</p>
+
+                        <div class="mt-4 text-sm text-slate-500">samir -k</div>
+
+                    </div>
+
+                    <div class="rounded-2xl border border-slate-200 p-6">
+                        <p class="text-slate-500">Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore,
+                            error quos tempore unde dignissimos sequi?</p>
+
+                        <div class="mt-4 text-sm text-slate-500">samir -k</div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--8 part-->
+    <section id="pricing" class="py-16 sm:py-20 bg-slate-50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold">Simple, transparent pricing</h2>
+                <p class="text-slate-600">Choose a plane Lorem ipsum dolor sit amet.</p>
+            </div>
+            <div class="grid gap-6 lg:grid-cols-3">
+                <!-- Plan -->
+                <div class="rounded-2xl border border-slate-200 p-6 bg-white">
+                    <div class="text-sm font-semibold text-brand-700">Starter</div>
+
+                    <div class="mt-3 text-4xl font-extrabold">$0</div>
+
+                    <p class="text-slate-600 mt-2">
+                        Lorem ipsum dolor sit amet.
+                    </p>
+
+                    <ul class="mt-4 space-y-4 text-sm text-slate-700 list-disc list-inside">
+                        <li>10 Components</li>
+                        <li>Community</li>
+                        <li>MIT License</li>
+                    </ul>
+
+                    <a href="#"
+                        class="mt-6 inline-block w-full text-center rounded-lg border border-slate-300 py-2 hover:border-brand-600">
+                        Get Started
+                    </a>
+                </div>
+
+                <div class="rounded-2xl border-2 border-brand-600 p-6 bg-white relative">
+
+                    <span class="absolute top-3 right-6 rounded-full bg-brand-600 text-white text-xs px-3 py-1">
+                        Popular
+                    </span>
+
+                    <div class="text-sm font-semibold text-brand-700">Pro</div>
+
+                    <div class="mt-3 text-4xl font-extrabold">$49</div>
+
+                    <p class="text-slate-600 mt-2">Lorem, ipsum dolor.</p>
+
+                    <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc list-inside">
+                        <li>10 Components</li>
+                        <li>Community</li>
+                        <li>MIT License</li>
+                    </ul>
+
+                    <a href="#"
+                        class="mt-6 inline-block w-full text-center rounded-lg bg-slate-600 text-white py-2 hover:bg-brand-600 transition">
+                        Buy Pro
+                    </a>
+
+                </div>
+
+                <div class="rounded-2xl border-2 border-slate-200 p-6 bg-white">
+
+                    <div class="text-sm font-semibold text-brand-700">Teams</div>
+
+                    <div class="mt-3 text-4xl font-extrabold">$129</div>
+
+                    <p class="text-slate-600 mt-2">
+                        Lorem ipsum dolor.
+                    </p>
+
+                    <ul class="mt-4 space-y-2 text-sm text-slate-700 list-disc list-inside">
+                        <li>10 Components</li>
+                        <li>Community</li>
+                        <li>MIT License</li>
+                    </ul>
+
+                    <a href="#"
+                        class="mt-6 inline-block w-full text-center rounded-lg bg-slate-600 text-white py-2 hover:bg-brand-600 transition">
+                        Contact Sales
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--9 part-->
+    <section class="py-16 sm:py-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold">Meet the team</h2>
+                <p class="text-slate-500">Small but mighty.</p>
+            </div>
+            <div class="grid gap-6 sm:grid-cold-2 lg:grid-cols-4">
+                <div class="rounded-2xl border border-slate-200 p-6 text-center">
+                    <img src="https://media.istockphoto.com/id/2239960089/photo/professional-businesswoman-using-a-digital-tablet-in-a-bright-office-embodying-innovation.jpg?s=612x612&w=0&k=20&c=T6rNtHK1jtN5FCgxoUm1YNr-SPdr6Xwxmms0UKX5iYI="
+                        alt="" class="h-20 w-20 rounded-full mx-auto odject-cover">
+                    <div class="mt-4 font-semibold">Priya sharma</div>
+                    <div class="text-sm  text-slate-500">Design Lead</div>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 p-6 text-center">
+                    <img src="https://media.istockphoto.com/id/2275523719/photo/young-asian-businesswoman-using-digital-tablet-in-modern-office.jpg?s=612x612&w=0&k=20&c=2UXtQWriGQ9E87vjfJ_gYsZM6oFs0N6uyYfdLYG_S6o="
+                        alt="" class="h-20 w-20 rounded-full mx-auto odject-cover">
+                    <div class="mt-4 font-semibold">monika limbachiya</div>
+                    <div class="text-sm  text-slate-500">Web Development Lead</div>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 p-6 text-center">
+                    <img src="https://plus.unsplash.com/premium_photo-1690587673708-d6ba8a1579a5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjl8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D"
+                        alt="" class="h-20 w-20 rounded-full mx-auto odject-cover">
+                    <div class="mt-4 font-semibold">jiya patel</div>
+                    <div class="text-sm  text-slate-500">UI/UX Lead</div>
+                </div>
+
+                <div class="rounded-2xl border border-slate-200 p-6 text-center">
+                    <img src="https://images.unsplash.com/photo-1521566652839-697aa473761a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzV8fHBlcnNvbnxlbnwwfHwwfHx8MA%3D%3D"
+                        alt="" class="h-20 w-20 rounded-full mx-auto odject-cover">
+                    <div class="mt-4 font-semibold">kajal desai</div>
+                    <div class="text-sm  text-slate-500">Design Lead</div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!--10 part-->
+    <section id="cta" class="py-20 bg-gradient-to-br from-brand-600 to-brand-800 text-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-3 items-center gap-8">
+                <div class="lg:col-span-2">
+                    <h2 class="text-4xl font-extrabold leading-tight">Ready to build somthing grate?</h2>
+                    <p class="mt-3 text-white/90">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reiciendis
+                        consequatur, itaque cum vitae, voluptates, quidem commodi nemo ipsa animi perspiciatis cumque
+                        soluta voluptatem tenetur temporibus!</p>
+
+                </div>
+                <div class="flex gap-3 lg:justify-end">
+                    <a class="px-5 py-3 rounded-xl bg-white text-slate-900 font-semibold">Satrt free</a>
+
+                    <a class="px-5 py-3 rounded-xl bg-black/20 border border-white/30 text-slate-900 font-semibold">See
+                        pricing</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--contact-->
+    <section id="contact" class="py-16 sm:py-20">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-5xl">
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="rounded-2xl border border-slate-200 p-6">
+                    <h3 class="text-xl font-semibold">Send us a message</h3>
+                    <form class="mt-4 grid gap-4">
+                        <input class="w-full rounded-lg border border-slate-300 px-4 py-2" placeholder="Full Name " />
+
+                        <input class="w-full rounded-lg border border-slate-300 px-4 py-2" placeholder="Full Email " />
+                        <textarea class="w-full rounded-lg border border-slate-300 px-4 py-2"
+                            placeholder="Tell us About your project..."></textarea>
+                        <button class="rounded-lg bg-brand-600 text-white px-4 py-2" type="submit">Submit</button>
+                    </form>
+                </div>
+                <div class="rounded-2xl border border-slate-200 p-6">
+                    <h3 class="text-xl font-semibold">Visit our studio</h3>
+                    <p class="text-slate-600 mt-2">Lorem ipsum dolor sit amet consectetur adipisicing.</p>
+                    <div class="mt-6 grid gap-4">
+                        <div class="flex gap-3 items-start">
+                            <span class="inlaine-flex h-8 w-8 items-center justify-center rounded-lg bg-brand-100"><img
+                                    src="https://cdn-icons-png.flaticon.com/128/152/152851.png" alt=""></span>
+                            <div>
+                                <div class="font-medium">+91 9944567890
+                                </div>
+                                <div class="text-sm text-slate-600">Mon-Fri, 9am-6pm IST</div>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3 items-start">
+                            <span class="inlaine-flex h-8 w-8 items-center justify-center rounded-lg bg-brand-100"><img
+                                    src="https://cdn-icons-png.flaticon.com/128/646/646094.png" alt=""></span>
+                            <div>
+                                <div class="font-medium">priya@0123
+                                </div>
+                                <div class="text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur.</div>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3 items-start">
+                            <span class="inlaine-flex h-8 w-8 items-center justify-center rounded-lg bg-brand-100"><img
+                                    src="https://cdn-icons-png.flaticon.com/128/2088/2088617.png" alt=""></span>
+                            <div>
+                                <div class="font-medium">support
+                                </div>
+                                <div class="text-sm text-slate-600">Lorem ipsum dolor sit amet consectetur.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--footer-->
+    <footer class="border-t border-slate-200 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-12">
+            <div class="grid gap-8 md:grid-cols-4">
+                <div>
+                    <a href="#" class="flex items-center gap-2 font-extrabold text-xl">
+                        <span class="inline-flex h-8 w-8 items-center judtify-center rounded-lg bg-brand-600 text-white
+                    "> T</span>Tailwind 12-UI
+                    </a>
+                    <p class="text-slate-600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus,
+                        iure?</p>
+                </div>
+                <div>
+                    <div class="font-semibold mb-3">Product</div>
+                    <ul class="space-y-2 text-slate-600">
+                        <li><a class="hover:text-brand-600">Features</a></li>
+                        <li><a class="hover:text-brand-600">Pricing</a></li>
+                        <li><a class="hover:text-brand-600">Changelog</a></li>
+                        <li><a class="hover:text-brand-600">Roadmap</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="font-semibold mb-3">Comapny</div>
+                    <ul class="space-y-2 text-slate-600">
+                        <li><a class="hover:text-brand-600">About</a></li>
+                        <li><a class="hover:text-brand-600">Blog</a></li>
+                        <li><a class="hover:text-brand-600">Careers</a></li>
+                        <li><a class="hover:text-brand-600">Conatc</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="font-semibold mb-3">Legal</div>
+                    <ul class="space-y-2 text-slate-600">
+                        <li><a class="hover:text-brand-600">Terms</a></li>
+                        <li><a class="hover:text-brand-600">Privacy</a></li>
+                        <li><a class="hover:text-brand-600">Licensing</a></li>
+
+                    </ul>
+                </div>
+
+
+
+            </div>
+            <div class="mt-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm
+            text-slate-500">
+        <div>Tailwind 12 UI . All rights reserved</div>
+        <div class="flex items-center gap-4">
+            <a class="hover:text-slate-900" href="#">Twitter</a>
+            <a class="hover:text-slate-900" href="#">Git hub</a>
+            <a class="hover:text-slate-900" href="#">Dribble</a>
+        </div>
+        </div>
+        </div>
+    </footer>
+
+
+</body>
+
+</html>
